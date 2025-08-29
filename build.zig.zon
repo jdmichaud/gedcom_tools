@@ -1,0 +1,23 @@
+.{
+    .name = .gedcom_tools,
+    .version = "0.1.0",
+    .fingerprint = 0x89d46c832b266df3,
+    .minimum_zig_version = "0.14.1",
+    .dependencies = .{
+        .zig_utils = .{
+            .url = "https://github.com/jdmichaud/zig-utils/archive/145ac803a756bac6f4d08f6526606310c877da8d.tar.gz",
+            .hash = "zig_utils-0.1.0-Qth2wdO9AAAlVBpUsXWqzj4OhRf7V_g8Cuuk6t_SaVKq",
+        },
+        .vaxis = .{
+            .url = "https://github.com/rockorager/libvaxis/archive/de4f564ba281e9ed4df65834d00727d88f56632b.tar.gz",
+            .hash = "vaxis-0.5.1-BWNV_JIWCQAoX8lZ-5eLf-sFzA-h7aXvNNEenyC2b83s",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
